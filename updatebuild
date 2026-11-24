@@ -1,0 +1,7 @@
+#!/bin/bash
+echo "" >> ./platforms/android/gradle.properties
+echo "android.useAndroidX=true" >> ./platforms/android/gradle.properties
+echo "android.enableJetifier=true" >> ./platforms/android/gradle.properties
+gsed -i 's/com\.android\.tools\.build\:gradle\:3\.3\.0/com\.android\.tools\.build\:gradle\:4\.0\.0/g' ./platforms/android/build.gradle
+echo "sdk.dir=/users/delmarhager1/Library/Android/sdk" > ./platforms/android/local.properties
+gsed -i '/lintOptions {$/a\\tcheckReleaseBuilds false;' ./platforms/android/app/build.gradle

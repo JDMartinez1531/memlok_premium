@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget android-versionCode="2002464" id="com.agilebuilders.memlok" version="picutues"
+        xmlns:tools="http://schemas.android.com/tools"
+        xmlns="https://www.w3.org/ns/widgets"
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:gap="http://phonegap.com/ns/1.0">
+    <name>MemLok</name>
+    <description>
+MemLok Bible Scripture Memory
+    </description>
+    <author email="support@phonegap.com" href="http://phonegap.com">
+        AgileBuilders
+                                <Team />
+</author>
+    <feature name="http://api.phonegap.com/1.0/device" />
+    <platform name="ios">
+        <config-file mode="merge" parent="NSPhotoLibraryUsageDescription" target="*-Info.plist">
+            <string>MemLok accesses your photo library so you can select a photo to use as a visual memory prompt on a custom Bible verse card. For example, you can choose a family or nature photo to help you remember a verse.</string>
+        </config-file>
+    </platform>
+    <platform name="ios">
+        <plugin name="cordova-plugin-camera">
+        </plugin>
+        <plugin name="cordova-plugin-purchase" source="npm" version="^13.x" />
+        <feature name="Camera">
+            <param name="ios-package" value="CDVCamera" />
+        </feature>
+        <preference name="deployment-target" value="15.0" />
+        <preference name="exit-on-suspend" value="false" />
+        <preference name=" StatusBarOverlaysWebview" value="false" />
+        <feature name="StatusBar">
+            <param name="ios-package" onload="true" value="CDVStatusBar" />
+        </feature>
+        <config-file mode="merge" parent="NSPhotoLibraryUsageDescription" target="*-Info.plist">
+            <string>MemLok accesses your photo library so you can select a photo to use as a visual memory prompt on a custom Bible verse card. For example, you can choose a family or nature photo to help you remember a verse.</string>
+        </config-file>
+        <splash src="www/res/screen/ios/Default@2x~universal~anyany.jpg" />
+        <icon height="1024" src="www/res/icon/ios/icon-1024.png" width="1024" />
+        <icon height="76" src="www/res/icon/ios/icon-76.png" width="76" />
+        <icon height="114" src="www/res/icon/ios/icon-50@2x.png" width="114" />
+        <icon height="152" src="www/res/icon/ios/icon-76@2x.png" width="152" />
+        <icon height="180" src="www/res/icon/ios/icon-60@3x.png" width="180" />
+        <icon height="60" src="www/res/icon/ios/icon-60.png" width="60" />
+        <icon height="120" src="www/res/icon/ios/icon-60@2x.png" width="120" />
+        <icon height="29" src="www/res/icon/ios/icon-small.png" width="29" />
+        <icon height="58" src="www/res/icon/ios/icon-small@2x.png" width="58" />
+        <icon height="40" src="www/res/icon/ios/icon-40.png" width="40" />
+        <icon height="80" src="www/res/icon/ios/icon-40@2x.png" width="80" />
+        <icon height="120" src="www/res/icon/ios/icon-40@3x.png" width="120" />
+        <icon height="57" src="www/res/icon/ios/icon.png" width="57" />
+        <icon height="72" src="www/res/icon/ios/icon-72.png" width="72" />
+        <icon height="144" src="www/res/icon/ios/icon-72@2x.png" width="144" />
+        <icon height="29" src="www/res/icon/ios/icon-small.png" width="29" />
+        <icon height="58" src="www/res/icon/ios/icon-small@2x.png" width="58" />
+        <icon height="87" src="www/res/icon/ios/icon-small@3x.png" width="87" />
+        <icon height="50" src="www/res/icon/ios/icon-50.png" width="50" />
+        <icon height="100" src="www/res/icon/ios/icon-50@2x.png" width="100" />
+        <icon height="50" src="www/res/icon/ios/icon-small-50.png" width="50" />
+        <icon height="100" src="www/res/icon/ios/icon-small-50@2x.png" width="100" />
+        <icon height="167" src="www/res/icon/ios/icon-83.5x83.5@2x.png" width="167" />
+    </platform>
+    <platform name="android">
+        <resource-file
+          src="proguard-rules.pro"
+          target="app/proguard-rules.pro" />
+        <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+        <edit-config file="app/src/main/AndroidManifest.xml" mode="merge" target="/manifest/application">
+            <application android:allowBackup="false" android:fullBackupContent="false" />
+        </edit-config>
+        <plugin name="cordova-plugin-purchase" spec="13.x">
+            <variable name="BILLING_KEY" value="MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhVz7F2416ImbUjsrxlTDzxan8Dxw5HmN8HPHhsy4tzHAwM/Hc56wptt5T/infhiyNVWnfwGs6jZ30GEKy8PTpSz0OZRaR9IHFKxCA3fSTmRykNT3AKp1fDH2yvExfx5F7c9fMhLwuftfotlIrgtZ1Gl9mVJfq+VnnRA59o7MC1mbEIuP02AiUt9lKz6zgyibXol+0YrkME+R+qZV6BQLVnwGbDWvH6BZx6oq/gL1Epd9Zf0sdVh66AkpbFgJLqHFs/Q6alxYlPOIMFRdotA7OMnhudlzj94TU8UCH49u/UD2zN780+xc7ssKty33jDVWbsgauBm0+s6PKydbEuWSxQIDAQAB" />
+            <variable name="BILLING_TYPE" value="inapp" />
+            <variable name="PRODUCTS" value="forever_edition" />
+        </plugin>
+        <uses-permission android:name="android.permission.INTERNET" />
+        <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+        <preference name="AndroidWindowSplashScreenAnimatedIcon" value="www/res/screen/android/screen-hdpi-portrait.png" />
+        <preference name="AndroidWindowSplashScreenBackground" value="#E29929" />
+        <preference name="AndroidPersistentFileLocation" value="Compatibility" />
+        <plugin name="cordova-plugin-androidx-adapter" />
+        <preference name="AndroidXEnabled" value="true" />
+        <edit-config file="app/src/main/AndroidManifest.xml" mode="merge" target="/manifest/application">
+            <application android:usesCleartextTraffic="true" />
+        </edit-config>
+        <plugin name="cordova-plugin-android-licensing" />
+        <preference name="StatusBarBackgroundColor" value="#396b9e" />
+        <preference name="StatusBarStyle" value="lightcontent" />
+        <plugin name="cordova-plugin-camera">
+            <variable name="CAMERA_USAGE_DESCRIPTION" value="May MemLok take photos for cards?" />
+            <variable name="PHOTOLIBRARY_USAGE_DESCRIPTION" value="May MemLok use your photos for cards?" />
+        </plugin>
+        <preference name="exported" value="true" />
+        <preference name="SplashScreen" value="screen" />
+        <preference name="SplashScreenDelay" value="3000" />
+        <preference name="AutoHideSplashScreen" value="true" />
+        <preference name="ShowSplashScreenSpinner" value="true" />
+        <preference name="SplashMaintainAspectRatio" value="true" />
+        <preference name="SplashScreenSpinnerColor" value="#ccffff" />
+        <preference name="AndroidPersistentFileLocation" value="Compatibility" />
+        <preference name="android-minSdkVersion" value="23" />
+        <preference name="android-targetSdkVersion" value="36" />
+        <preference name="android-compileSdkVersion" value="36" />
+        <preference name="android-installLocation" value="auto" />
+        <icon gap:density="ldpi" gap:platform="android" src="www/res/icon/android/icon-36-ldpi.png" />
+        <icon gap:density="mdpi" gap:platform="android" src="www/res/icon/android/icon-48-mdpi.png" />
+        <icon gap:density="hdpi" gap:platform="android" src="www/res/icon/android/icon-72-hdpi.png" />
+        <icon gap:density="xhdpi" gap:platform="android" src="www/res/icon/android/icon-96-xhdpi.png" />
+    </platform>
+    <preference name="DisallowOverscroll" value="true" />
+    <preference name="phonegap-version" value="cli-9.0.0" />
+    <preference name="permissions" value="none" />
+    <preference name="target-device" value="universal" />
+    <preference name="Fullscreen" value="false" />
+    <preference name="webviewbounce" value="true" />
+    <preference name="prerendered-icon" value="true" />
+    <preference name="stay-in-webview" value="false" />
+    <preference name="SuppressesIncrementalRendering" value="true" />
+    <preference name="detect-data-types" value="true" />
+    <preference name="exit-on-suspend" value="false" />
+    <preference name="show-splash-screen-spinner" value="true" />
+    <preference name="SplashMaintainAspectRatio" value="true" />
+    <preference name="SplashScreenSpinnerColor" value="#ccffff" />
+    <preference name="auto-hide-splash-screen" value="true" />
+    <preference name="disable-cursor" value="false" />
+    <preference name="DisallowOverscroll" value="true" />
+    <preference name="EnableViewportScale" value="true" />
+    <preference name="SplashScreenDelay" value="5000" />
+    <plugin name="cordova-plugin-keyboard" />
+    <plugin name="cordova-launch-review" />
+    <plugin name="cordova-plugin-statusbar" />
+    <plugin name="cordova-plugin-device" />
+    <plugin name="cordova-plugin-file" />
+    <plugin name="cordova-plugin-inappbrowser" />
+    <plugin name="cordova-plugin-splashscreen" />
+    <plugin name="cordova-plugin-screen-orientation" />
+    <plugin name="cordova-plugin-local-notification" />
+    <plugin name="cordova-plugin-dialogs" />
+    <feature name="InAppBrowser">
+        <param name="android-package" value="org.apache.cordova.inappbrowser.InAppBrowser" />
+    </feature>
+    <feature name="InAppBrowser">
+        <param name="ios-package" value="CDVInAppBrowser" />
+    </feature>
+    <feature name="Device">
+        <param name="android-package" value="cordova-plugin-device" />
+    </feature>
+    <feature name="File">
+        <param name="android-package" value="org.apache.cordova.file.FileUtils" />
+    </feature>
+    <feature name="File">
+        <param name="ios-package" value="CDVFile" />
+    </feature>
+    <feature name="Camera">
+        <param name="android-package" value="org.apache.cordova.camera.CameraLauncher" />
+    </feature>
+    <feature name="Camera">
+        <param name="ios-package" value="CDVCamera" />
+    </feature>
+    <feature name="SocialSharing">
+        <param name="ios-package" value="SocialSharing" />
+    </feature>
+    <feature name="SocialSharing">
+        <param name="android-package" value="nl.xservices.plugins.SocialSharing" />
+    </feature>
+    <feature name="SocialSharing">
+        <param name="wp-package" value="SocialSharing" />
+    </feature>
+    <feature name="SplashScreen">
+        <param name="android-package" value="org.apache.cordova.splashscreen.SplashScreen" />
+    </feature>
+    <feature name="SplashScreen">
+        <param name="ios-package" value="CDVSplashScreen" />
+    </feature>
+    <platform name="android">
+        <allow-intent href="market:*" />
+        <allow-intent href="*://*.memlokapp.com/*" />
+        <allow-intent href="*://*.stbaserver.com/*" />
+        <allow-intent href="http://*/*" />
+        <allow-intent href="https://*/*" />
+        <allow-intent href="tel:*" />
+        <allow-intent href="sms:*" />
+        <allow-intent href="mailto:*" />
+        <allow-intent href="geo:*" />
+        <allow-intent href="https://www.memlokapp.com/*" />
+        <allow-intent href="https://www.stbaserver.com/*" />
+    </platform>
+    <platform name="ios">
+        <allow-intent href="itms:*" />
+        <allow-intent href="itms-apps:*" />
+    </platform>
+    <access origin="https://www.memlokapp.com/*" />
+    <access origin="https://www.memlokapp.com/online" />
+    <access origin="https://www.memlokapp.com/version" />
+    <access origin="https://www.stbaserver.com/*" />
+    <allow-intent href="*://*.memlokapp.com/*" />
+    <allow-intent href="*://*.stbaserver.com/*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <allow-intent href="https://*/*" />
+    <content src="index.html" />
+    <feature name="CDVWKWebViewEngine">
+        <param name="ios-package" value="CDVWKWebViewEngine" />
+    </feature>
+    <preference name="CordovaWebViewEngine" value="CDVWKWebViewEngine" />
+</widget>

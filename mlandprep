@@ -1,0 +1,12 @@
+#zsh
+version=$(grep 'com.agilebuilders.memlok' config.xml | cut -d '"' -f 6)
+echo $version
+myDate=$(date)
+echo $myDate
+cp www/config-template.js config1.js
+sed "s/VERSION/$version/g" config1.js | sed "s/DATE/$myDate/g" > ./www/config.js
+cat www/config.js
+echo "android prep"
+cordova prepare android
+
+

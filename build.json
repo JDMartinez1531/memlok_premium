@@ -1,0 +1,11 @@
+{
+  "android": {
+    "release": {
+      "keystore": "memlokbundle.jks",
+      "storePassword": "memlok4500",
+      "alias": "memlok",
+      "password": "memlok4500",
+      "keystoreType": ""
+    }
+  }
+}

@@ -1,0 +1,1 @@
+var buildConfig = {version: "6.2.7",  remoteServer: false, desktop: true, host: "localhost", port: "8081", imageHost: "http://www.stbaserver.com", imagePort: "8081"}

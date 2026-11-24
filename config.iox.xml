@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.agilebuilders.memlok4" version="6.1.2" xmlns="http://www.w3.org/ns/widgets" xmlns:gap="http://phonegap.com/ns/1.0">
+    <name>MemLok</name>
+    <description>
+        MemLok Scripture Memory
+    </description>
+    <author email="support@phonegap.com" href="http://phonegap.com">
+        AgileBuilders Team
+    </author>
+    <platform name="ios">
+        <preference name="exit-on-suspend" value="false" />
+        <preference name=" StatusBarOverlaysWebview" value="false" />
+        <feature name="StatusBar">
+            <param name="ios-package" onload="true" value="CDVStatusBar" />
+        </feature>
+        <splash src="res/screen/ios/Default@2x~universal~anyany.png" />
+        <icon height="1024" src="res/icon/ios/icon-1024.png" width="1024" />
+        <icon height="76" src="res/icon/ios/icon-76.png" width="76" />
+        <icon height="114" src="res/icon/ios/icon-50@2x.png" width="114" />
+        <icon height="152" src="res/icon/ios/icon-76@2x.png" width="152" />
+        <icon height="180" src="res/icon/ios/icon-60@3x.png" width="180" />
+        <icon height="60" src="res/icon/ios/icon-60.png" width="60" />
+        <icon height="120" src="res/icon/ios/icon-60@2x.png" width="120" />
+        <icon height="29" src="res/icon/ios/icon-small.png" width="29" />
+        <icon height="58" src="res/icon/ios/icon-small@2x.png" width="58" />
+        <icon height="40" src="res/icon/ios/icon-40.png" width="40" />
+        <icon height="80" src="res/icon/ios/icon-40@2x.png" width="80" />
+        <icon height="120" src="res/icon/ios/icon-40@3x.png" width="120" />
+        <icon height="57" src="res/icon/ios/icon.png" width="57" />
+        <icon height="72" src="res/icon/ios/icon-72.png" width="72" />
+        <icon height="144" src="res/icon/ios/icon-72@2x.png" width="144" />
+        <icon height="29" src="res/icon/ios/icon-small.png" width="29" />
+        <icon height="58" src="res/icon/ios/icon-small@2x.png" width="58" />
+        <icon height="87" src="res/icon/ios/icon-small@3x.png" width="87" />
+        <icon height="50" src="res/icon/ios/icon-50.png" width="50" />
+        <icon height="100" src="res/icon/ios/icon-50@2x.png" width="100" />
+        <icon height="50" src="res/icon/ios/icon-small-50.png" width="50" />
+        <icon height="100" src="res/icon/ios/icon-small-50@2x.png" width="100" />
+        <icon height="167" src="res/icon/ios/icon-83.5x83.5@2x.png" width="167" />
+    </platform>
+    <preference name="WindowSize" value="600x900" />
+    <feature name="http://api.phonegap.com/1.0/device" />
+    <preference name="phonegap-version" value="cli-7.0.1" />
+    <preference name="permissions" value="none" />
+    <preference name="orientation" value="default" />
+    <preference name="target-device" value="universal" />
+    <preference name="Fullscreen" value="false" />
+    <preference name="webviewbounce" value="true" />
+    <preference name="prerendered-icon" value="true" />
+    <preference name="stay-in-webview" value="false" />
+    <preference name="SuppressesIncrementalRendering" value="true" />
+    <preference name="detect-data-types" value="true" />
+    <preference name="exit-on-suspend" value="false" />
+    <preference name="show-splash-screen-spinner" value="true" />
+    <preference name="auto-hide-splash-screen" value="true" />
+    <preference name="disable-cursor" value="false" />
+    <preference name="android-minSdkVersion" value="10" />
+    <preference name="android-installLocation" value="auto" />
+    <preference name="DisallowOverscroll" value="true" />
+    <preference name="EnableViewportScale" value="true" />
+    <icon density="ldpi" platform="android" src="res/icon/android/icon-36-ldpi.png" />
+    <icon density="mdpi" platform="android" src="res/icon/android/icon-48-mdpi.png" />
+    <icon density="hdpi" platform="android" src="res/icon/android/icon-72-hdpi.png" />
+    <icon density="xhdpi" platform="android" src="res/icon/android/icon-96-xhdpi.png" />
+    <icon platform="blackberry" src="res/icon/blackberry/icon-80.png" />
+    <icon platform="blackberry" src="res/icon/blackberry/icon-80.png" state="hover" />
+    <icon platform="webos" src="res/icon/webos/icon-64.png" />
+    <icon platform="winphone" src="res/icon/windows-phone/icon-48.png" />
+    <icon platform="winphone" role="background" src="res/icon/windows-phone/icon-173.png" />
+    <splash density="ldpi" platform="android" src="res/screen/android/screen-ldpi-portrait.png" />
+    <splash density="mdpi" platform="android" src="res/screen/android/screen-mdpi-portrait.png" />
+    <splash density="hdpi" platform="android" src="res/screen/android/screen-hdpi-portrait.png" />
+    <splash density="xhdpi" platform="android" src="res/screen/android/screen-xhdpi-portrait.png" />
+    <splash platform="blackberry" src="res/screen/blackberry/screen-225.png" />
+    <splash platform="winphone" src="res/screen/windows-phone/screen-portrait.jpg" />
+    <preference name="SplashScreen" value="screen.png" />
+    <preference name="SplashScreenDelay" value="5000" />
+    <feature name="StatusBar">
+        <param name="ios-package" onload="true" value="CDVStatusBar" />
+    </feature>
+    <feature name="InAppBrowser">
+        <param name="android-package" value="org.apache.cordova.inappbrowser.InAppBrowser" />
+    </feature>
+    <feature name="InAppBrowser">
+        <param name="ios-package" value="CDVInAppBrowser" />
+    </feature>
+    <feature name="Device">
+        <param name="android-package" value="org.apache.cordova.Device" />
+    </feature>
+    <feature name="File">
+        <param name="android-package" value="org.apache.cordova.file.FileUtils" />
+    </feature>
+    <feature name="File">
+        <param name="ios-package" value="CDVFile" />
+    </feature>
+    <feature name="Camera">
+        <param name="android-package" value="org.apache.cordova.camera.CameraLauncher" />
+    </feature>
+    <feature name="Camera">
+        <param name="ios-package" value="CDVCamera" />
+    </feature>
+    <feature name="SocialSharing">
+        <param name="ios-package" value="SocialSharing" />
+    </feature>
+    <feature name="SocialSharing">
+        <param name="android-package" value="nl.xservices.plugins.SocialSharing" />
+    </feature>
+    <feature name="SocialSharing">
+        <param name="wp-package" value="SocialSharing" />
+    </feature>
+    <feature name="SplashScreen">
+        <param name="android-package" value="org.apache.cordova.splashscreen.SplashScreen" />
+    </feature>
+    <feature name="SplashScreen">
+        <param name="ios-package" value="CDVSplashScreen" />
+    </feature>
+    <access origin="*" />
+    <access launch-external="yes" origin="mailto:*" />
+    <content src="index.html" />
+    <plugin name="org.apache.cordova.statusbar" />
+    <plugin name="org.apache.cordova.camera">
+        <variable name="CAMERA_USAGE_DESCRIPTION" value="MemLok would like to access the camera to take pictures for cards." />
+        <variable name="PHOTOLIBRARY_USAGE_DESCRIPTION" value="MemLok would like to access the photo library for creating cards." />
+    </plugin>
+    <plugin name="org.apache.cordova.inappbrowser" />
+    <plugin name="cordova-plugin-media-capture" />
+    <plugin name="cordova-plugin-splashscreen" spec="2.1.0" />
+    <plugin name="cordova-plugin-whitelist" />
+    <plugin name="cordova-plugin-x-socialsharing" />
+    <plugin name="org.apache.cordova.device" />
+    <plugin name="cordova-plugin-screen-orientation" spec="~3.0.1" />
+</widget>

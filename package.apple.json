@@ -1,0 +1,54 @@
+{
+  "devDependencies": {
+    "cordova-ios": "6.3",
+    "cordova-launch-review": "^4.0.1",
+    "cordova-plugin-badge": "^0.8.9",
+    "cordova-plugin-camera": "^7.0.0",
+    "cordova-plugin-device": "^2.1.0",
+    "cordova-plugin-dialogs": "^2.0.2",
+    "cordova-plugin-file": "^8.0.1",
+    "cordova-plugin-inappbrowser": "^6.0.0",
+    "cordova-plugin-keyboard": "^1.2.0",
+    "cordova-plugin-local-notification": "^0.9.0-beta.2",
+    "cordova-plugin-media": "^7.0.0",
+    "cordova-plugin-purchase": "^13.10.0",
+    "cordova-plugin-screen-orientation": "^3.0.4",
+    "cordova-plugin-splashscreen": "^6.0.2",
+    "cordova-plugin-statusbar": "^4.0.0",
+    "cordova-plugin-tts-advanced": "^0.5.3",
+    "electron": "^29.0.0"
+  },
+  "cordova": {
+    "plugins": {
+      "cordova-plugin-inappbrowser": {},
+      "cordova-plugin-device": {},
+      "cordova-plugin-file": {},
+      "cordova-plugin-camera": {
+        "CAMERA_USAGE_DESCRIPTION": "May MemLok take photos for cards?",
+        "PHOTOLIBRARY_USAGE_DESCRIPTION": "May MemLok use your photos for cards?"
+      },
+      "cordova-plugin-tts-advanced": {},
+      "cordova-plugin-statusbar": {},
+      "cordova-plugin-purchase": {},
+      "cordova-plugin-keyboard": {},
+      "cordova-launch-review": {},
+      "cordova-plugin-splashscreen": {},
+      "cordova-plugin-screen-orientation": {},
+      "cordova-plugin-local-notification": {},
+      "cordova-plugin-dialogs": {},
+      "cordova-plugin-media": {
+        "KEEP_AVAUDIOSESSION_ALWAYS_ACTIVE": "NO"
+      },
+      "cordova-plugin-printer": {},
+      "cordova-pdf-generator": {}
+    },
+    "platforms": [
+      "ios"
+    ]
+  },
+  "dependencies": {
+    "cordova-pdf-generator": "^2.1.1",
+    "cordova-plugin-printer": "^0.8.0"
+  }
+}
+

@@ -1,0 +1,7 @@
+#rm -rf ~/.gradle
+rm -rf platforms
+rm -rf plugins
+cordova platform add android
+updatebuild
+cordova platform add ios
+mlprep
